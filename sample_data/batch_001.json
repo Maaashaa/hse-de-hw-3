@@ -1,0 +1,37 @@
+{
+    "batch_id": "batch_001",
+    "batch_order": 1,
+    "source_updated_at": "2025-01-15",
+    "records": [
+        {
+            "countryiso3code": "USA",
+            "country": {"id": "US", "value": "United States"},
+            "indicator": {
+                "id": "NY.GDP.MKTP.CD",
+                "value": "GDP (current US$)"
+            },
+            "date": "2023",
+            "value": 27000000000000
+        },
+        {
+            "countryiso3code": "DEU",
+            "country": {"id": "DE", "value": "Germany"},
+            "indicator": {
+                "id": "NY.GDP.MKTP.CD",
+                "value": "GDP (current US$)"
+            },
+            "date": "2023",
+            "value": 4500000000000
+        },
+        {
+            "countryiso3code": "GBR",
+            "country": {"id": "GB", "value": "United Kingdom"},
+            "indicator": {
+                "id": "NY.GDP.MKTP.CD",
+                "value": "GDP (current US$)"
+            },
+            "date": "2023",
+            "value": 3400000000000
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+                          Table "dm.country_economics"
+       Column       |           Type           | Collation | Nullable | Default 
+--------------------+--------------------------+-----------+----------+---------
+ country_code       | character varying(3)     |           |          | 
+ country_name       | text                     |           |          | 
+ year               | smallint                 |           |          | 
+ gdp_usd            | numeric                  |           |          | 
+ gdp_growth_pct     | numeric                  |           |          | 
+ population         | bigint                   |           |          | 
+ inflation_pct      | numeric                  |           |          | 
+ gdp_per_capita_usd | numeric                  |           |          | 
+ source_loaded_at   | timestamp with time zone |           |          | 
+
+ total_rows | unique_keys | countries | min_year | max_year 
+------------+-------------+-----------+----------+----------
+       5425 |        5425 |       217 |     2000 |     2024
+(1 row)
+
+ missing_gdp | missing_growth | missing_population | missing_inflation | missing_gdp_per_capita 
+-------------+----------------+--------------------+-------------------+------------------------
+         183 |            257 |                  0 |               897 |                    183
+(1 row)
+
+ country_code | country_name  | year | gdp_billion_usd | gdp_growth_pct | population | inflation_pct | gdp_per_capita_usd 
+--------------+---------------+------+-----------------+----------------+------------+---------------+--------------------
+ USA          | United States | 2023 |        27811.52 |           2.93 |  336755052 |          4.12 |           82586.78
+ CHN          | China         | 2023 |        18270.36 |           5.42 | 1410710000 |          0.23 |           12951.18
+ DEU          | Germany       | 2023 |         4562.21 |          -0.87 |   83287273 |          5.95 |           54776.77
+ JPN          | Japan         | 2023 |         4384.85 |           0.72 |  124516650 |          3.27 |           35215.00
+ CAN          | Canada        | 2023 |         2196.59 |           1.95 |   40049088 |          3.88 |           54847.54
+(5 rows)
+

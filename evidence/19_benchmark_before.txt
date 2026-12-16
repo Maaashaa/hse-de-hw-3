@@ -1,0 +1,100 @@
+Query result and warm-up
+  country_name  | gdp_billion_usd 
+----------------+-----------------
+ United States  |        27811.52
+ China          |        18270.36
+ Germany        |         4562.21
+ Japan          |         4384.85
+ India          |         3500.91
+ United Kingdom |         3420.80
+ France         |         3056.25
+ Italy          |         2316.88
+ Canada         |         2196.59
+ Brazil         |         2191.13
+(10 rows)
+
+Measurement 1
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Limit  (cost=151.40..151.43 rows=10 width=53) (actual rows=10 loops=1)
+   Buffers: shared hit=78
+   ->  Sort  (cost=151.40..151.93 rows=210 width=53) (actual rows=10 loops=1)
+         Sort Key: gdp_usd DESC, country_name
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=78
+         ->  Seq Scan on country_economics  (cost=0.00..146.86 rows=210 width=53) (actual rows=204 loops=1)
+               Filter: ((gdp_usd IS NOT NULL) AND (year = 2023))
+               Rows Removed by Filter: 5221
+               Buffers: shared hit=78
+ Planning Time: 0.027 ms
+ Execution Time: 0.276 ms
+(12 rows)
+
+Measurement 2
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Limit  (cost=151.40..151.43 rows=10 width=53) (actual rows=10 loops=1)
+   Buffers: shared hit=78
+   ->  Sort  (cost=151.40..151.93 rows=210 width=53) (actual rows=10 loops=1)
+         Sort Key: gdp_usd DESC, country_name
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=78
+         ->  Seq Scan on country_economics  (cost=0.00..146.86 rows=210 width=53) (actual rows=204 loops=1)
+               Filter: ((gdp_usd IS NOT NULL) AND (year = 2023))
+               Rows Removed by Filter: 5221
+               Buffers: shared hit=78
+ Planning Time: 0.014 ms
+ Execution Time: 0.249 ms
+(12 rows)
+
+Measurement 3
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Limit  (cost=151.40..151.43 rows=10 width=53) (actual rows=10 loops=1)
+   Buffers: shared hit=78
+   ->  Sort  (cost=151.40..151.93 rows=210 width=53) (actual rows=10 loops=1)
+         Sort Key: gdp_usd DESC, country_name
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=78
+         ->  Seq Scan on country_economics  (cost=0.00..146.86 rows=210 width=53) (actual rows=204 loops=1)
+               Filter: ((gdp_usd IS NOT NULL) AND (year = 2023))
+               Rows Removed by Filter: 5221
+               Buffers: shared hit=78
+ Planning Time: 0.010 ms
+ Execution Time: 0.241 ms
+(12 rows)
+
+Measurement 4
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Limit  (cost=151.40..151.43 rows=10 width=53) (actual rows=10 loops=1)
+   Buffers: shared hit=78
+   ->  Sort  (cost=151.40..151.93 rows=210 width=53) (actual rows=10 loops=1)
+         Sort Key: gdp_usd DESC, country_name
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=78
+         ->  Seq Scan on country_economics  (cost=0.00..146.86 rows=210 width=53) (actual rows=204 loops=1)
+               Filter: ((gdp_usd IS NOT NULL) AND (year = 2023))
+               Rows Removed by Filter: 5221
+               Buffers: shared hit=78
+ Planning Time: 0.009 ms
+ Execution Time: 0.256 ms
+(12 rows)
+
+Measurement 5
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Limit  (cost=151.40..151.43 rows=10 width=53) (actual rows=10 loops=1)
+   Buffers: shared hit=78
+   ->  Sort  (cost=151.40..151.93 rows=210 width=53) (actual rows=10 loops=1)
+         Sort Key: gdp_usd DESC, country_name
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=78
+         ->  Seq Scan on country_economics  (cost=0.00..146.86 rows=210 width=53) (actual rows=204 loops=1)
+               Filter: ((gdp_usd IS NOT NULL) AND (year = 2023))
+               Rows Removed by Filter: 5221
+               Buffers: shared hit=78
+ Planning Time: 0.009 ms
+ Execution Time: 0.239 ms
+(12 rows)
+

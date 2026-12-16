@@ -1,0 +1,22 @@
+[2026-12-16T14:11:35.707+0000] {base.py:84} INFO - Retrieving connection 'macro_db'
+[2026-12-16T14:11:36.880+0000] {pipeline.py:457} INFO - [0m14:11:36  Running with dbt=1.9.4
+[0m14:11:36  Registered adapter: postgres=1.9.0
+[0m14:11:36  Unable to do partial parsing because change detected to override macro. Starting full parse.
+[0m14:11:36  Found 3 models, 3 sources, 435 macros
+[0m14:11:36  
+[0m14:11:36  Concurrency: 2 threads (target='dev')
+[0m14:11:36  
+[0m14:11:36  1 of 3 START sql table model dm.country_economics .............................. [RUN]
+[0m14:11:36  2 of 3 START sql view model stg.economic_indicators_parsed ..................... [RUN]
+[0m14:11:36  2 of 3 OK created sql view model stg.economic_indicators_parsed ................ [[32mCREATE VIEW[0m in 0.05s]
+[0m14:11:36  1 of 3 OK created sql table model dm.country_economics ......................... [[32mSELECT 5425[0m in 0.05s]
+[0m14:11:36  3 of 3 START sql view model stg.economic_indicators_typed ...................... [RUN]
+[0m14:11:36  3 of 3 OK created sql view model stg.economic_indicators_typed ................. [[32mCREATE VIEW[0m in 0.01s]
+[0m14:11:36  
+[0m14:11:36  Finished running 1 table model, 2 view models in 0 hours 0 minutes and 0.11 seconds (0.11s).
+[0m14:11:36  
+[0m14:11:36  [32mCompleted successfully[0m
+[0m14:11:36  
+[0m14:11:36  Done. PASS=3 WARN=0 ERROR=0 SKIP=0 TOTAL=3
+
+[2026-12-16T14:11:36.880+0000] {pipeline.py:464} INFO - dbt models completed successfully

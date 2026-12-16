@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: stg
+    tables:
+      - name: economic_indicators_raw
+
+  - name: metadata
+    schema: etl
+    tables:
+      - name: batch_inputs

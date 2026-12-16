@@ -1,0 +1,23 @@
+ total_rows | countries | indicators | min_year | max_year | missing_values 
+------------+-----------+------------+----------+----------+----------------
+      21700 |       217 |          4 |     2000 |     2024 |           1337
+(1 row)
+
+ batch_id  | inserted_rows | updated_rows |         processed_at          
+-----------+---------------+--------------+-------------------------------
+ batch_006 |         21700 |            0 | 2026-12-16 13:06:57.292191+00
+(1 row)
+
+  indicator_code   |            indicator_name             | total_rows | non_null_rows | missing_values 
+-------------------+---------------------------------------+------------+---------------+----------------
+ FP.CPI.TOTL.ZG    | Inflation, consumer prices (annual %) |       5425 |          4528 |            897
+ NY.GDP.MKTP.CD    | GDP (current US$)                     |       5425 |          5242 |            183
+ NY.GDP.MKTP.KD.ZG | GDP growth (annual %)                 |       5425 |          5168 |            257
+ SP.POP.TOTL       | Population, total                     |       5425 |          5425 |              0
+(4 rows)
+
+ country_year_pairs | complete_pairs | incomplete_pairs | inconsistent_names 
+--------------------+----------------+------------------+--------------------
+               5425 |           5425 |                0 |                  0
+(1 row)
+

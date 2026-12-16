@@ -1,0 +1,19 @@
+[2026-12-16T19:57:06.645+0000] {base.py:84} INFO - Retrieving connection 'macro_db'
+[2026-12-16T19:57:07.550+0000] {pipeline.py:459} INFO - [0m19:57:07  Running with dbt=1.9.4
+[0m19:57:07  Registered adapter: postgres=1.9.0
+[0m19:57:07  Found 3 models, 2 data tests, 3 sources, 435 macros
+[0m19:57:07  
+[0m19:57:07  Concurrency: 2 threads (target='dev')
+[0m19:57:07  
+[0m19:57:07  1 of 2 START test country_economics_keys ....................................... [RUN]
+[0m19:57:07  2 of 2 START test country_economics_reconciliation ............................. [RUN]
+[0m19:57:07  1 of 2 PASS country_economics_keys ............................................. [[32mPASS[0m in 0.02s]
+[0m19:57:07  2 of 2 PASS country_economics_reconciliation ................................... [[32mPASS[0m in 0.02s]
+[0m19:57:07  
+[0m19:57:07  Finished running 2 data tests in 0 hours 0 minutes and 0.06 seconds (0.06s).
+[0m19:57:07  
+[0m19:57:07  [32mCompleted successfully[0m
+[0m19:57:07  
+[0m19:57:07  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+
+[2026-12-16T19:57:07.550+0000] {pipeline.py:466} INFO - dbt models completed successfully

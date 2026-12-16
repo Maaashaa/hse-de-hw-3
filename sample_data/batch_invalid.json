@@ -1,0 +1,27 @@
+{
+    "batch_id": "batch_invalid",
+    "batch_order": 3,
+    "source_updated_at": "2025-03-15",
+    "records": [
+        {
+            "countryiso3code": "USA",
+            "country": {"id": "US", "value": "United States"},
+            "indicator": {
+                "id": "NY.GDP.MKTP.CD",
+                "value": "GDP (current US$)"
+            },
+            "date": "2024",
+            "value": 29000000000000
+        },
+        {
+            "countryiso3code": "USA",
+            "country": {"id": "US", "value": "United States"},
+            "indicator": {
+                "id": "NY.GDP.MKTP.CD",
+                "value": "GDP (current US$)"
+            },
+            "date": "2024",
+            "value": 30000000000000
+        }
+    ]
+}

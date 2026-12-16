@@ -1,0 +1,18 @@
+.env
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+logs/
+.pytest_cache/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+dbt/.user.yml
+
+# Generated World Bank and incremental demo batches
+sample_data/batch_006.json
+sample_data/batch_007_incremental_test.json
+sample_data/batch_008_incremental_restore.json

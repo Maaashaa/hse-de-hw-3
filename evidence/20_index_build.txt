@@ -1,0 +1,17 @@
+[2026-12-16T19:54:19.092+0000] {base.py:84} INFO - Retrieving connection 'macro_db'
+[2026-12-16T19:54:20.108+0000] {pipeline.py:459} INFO - [0m19:54:19  Running with dbt=1.9.4
+[0m19:54:19  Registered adapter: postgres=1.9.0
+[0m19:54:19  Found 3 models, 2 data tests, 3 sources, 435 macros
+[0m19:54:19  
+[0m19:54:19  Concurrency: 2 threads (target='dev')
+[0m19:54:19  
+[0m19:54:19  1 of 1 START sql incremental model dm.country_economics ........................ [RUN]
+[0m19:54:20  1 of 1 OK created sql incremental model dm.country_economics ................... [[32mINSERT 0 0[0m in 0.06s]
+[0m19:54:20  
+[0m19:54:20  Finished running 1 incremental model in 0 hours 0 minutes and 0.12 seconds (0.12s).
+[0m19:54:20  
+[0m19:54:20  [32mCompleted successfully[0m
+[0m19:54:20  
+[0m19:54:20  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+
+[2026-12-16T19:54:20.109+0000] {pipeline.py:466} INFO - dbt models completed successfully
